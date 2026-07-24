@@ -153,10 +153,11 @@ td{padding:9px 8px;border-bottom:1px solid var(--frosted);color:var(--ink);}
 <script>
 /* ============ REFERENCE DATA ============ */
 const SECTORS = [
-"Altair (Niket)","Atria (Ajay)","Aurora (Denina)","Capela (Neelam)","Cedra (Jennie)","Comet (Samir)",
-"Eclipse (Martin Sel)","Electra (Hossein)","Gemini (Vivek)","Halley (Neus)","Halo (Hannah)","Helios (Snigdha)",
-"Horizon (Martin)","Leo (Rahul)","Meteor (Alex)","Mira (Suleman)","Polaris (Johanna)","Pulsar (Ulrika)",
-"Rigel (Amit)","Sirius (Jesper)","Spica (Johan E)","Vega (Filiz)","Zenith (Matt)"
+"Altair (Niket)","Atlas (Zlatko)","Atria (Ajay)","Aurora (Denina)","Capela (Neelam)","Cedra (Jennie)",
+"Comet (Samir)","Crux (Thomas)","DS (Daniel)","Eclipse (Martin Sel)","Electra (Hossein)","Gemini (Vivek)",
+"Halley (Neus)","Halo (Hannah)","Helios (Snigdha)","Horizon (Martin)","Leo (Rahul)","Meteor (Alex)",
+"Mira (Suleman)","Nexware (Subhajit)","Orion (Johan A)","Polaris (Johanna)","Pulsar (Ulrika)","Rigel (Amit)",
+"Sirius (Jesper)","Spica (Johan E)","Vega (Filiz)","Zenith (Matt)"
 ];
 
 const STAGES = {
@@ -364,7 +365,7 @@ const DEPTS = {
         "Your wiki is comprehensive and AI-assisted as a habit.",
         "All onboarding/offboarding procedures are AI-assisted and team-owned."]}
 ]},
-"IT Crowd":{tag:"The Fixer",tasks:[
+"IT Crowd / Infra":{tag:"The Fixer",tasks:[
  {dim:"Customer onboarding &amp; transitions", scenario:"A new customer onboarding lands on your desk.",
   opts:["A manual checklist, built from scratch every time.",
         "Ask AI to check one step occasionally.",
@@ -784,6 +785,7 @@ screens.identity = () => {
       <select id="dep">
         <option value="">Select your department&hellip;</option>
         ${Object.keys(DEPTS).map(d=>`<option ${state.dept===d?"selected":""}>${esc(d)}</option>`).join("")}
+        <option value="" disabled>Data Science (questionnaire coming soon)</option>
       </select>
       <p class="warn" id="warn">All three fields are needed before lift-off.</p>
       <div class="row">
